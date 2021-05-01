@@ -19,7 +19,7 @@ _Note: You can apply `.only()` to multiple `it` and `describe` blocks._
 ```
 yarn mocha
 ```
-_Note: Remember to remove `.only()` before pushing so all the tests can run in GitHub Actions.
+_Note: Remember to remove `.only()` before pushing so all the tests can run in GitHub Actions._
 
 2. Now that you have your single test, the next thing to do is print out the response from the server by printing out `res.body`.
 
